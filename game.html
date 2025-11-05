@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Rock Paper Scissors</title>
+    <link rel="stylesheet" href="style.css" />
+</head>
+
+<body>
+    <div class="game-container">
+        <div class="top-bar">
+            <h1>✊ Rock ✋ Paper ✌️ Scissors</h1>
+            <button id="theme-toggle" title="Toggle theme">🌙</button>
+        </div>
+
+        <div class="score-board">
+            <div class="score player-score">
+                <h2>You</h2>
+                <span id="player-score">0</span>
+            </div>
+            <div class="score computer-score">
+                <h2>Computer</h2>
+                <span id="computer-score">0</span>
+            </div>
+        </div>
+
+        <div class="choices">
+            <button class="choice" data-choice="rock">
+                <img src="rock.png" alt="Rock" />
+            </button>
+            <button class="choice" data-choice="paper">
+                <img src="paper.png" alt="Paper" />
+            </button>
+            <button class="choice" data-choice="scissors">
+                <img src="scissors.png" alt="Scissors" />
+            </button>
+        </div>
+
+        <div class="results">
+            <div class="result-img">
+                <img id="player-img" src="images/question.png" alt="Player Choice" />
+                <img id="computer-img" src="images/question.png" alt="Computer Choice" />
+            </div>
+            <h2 id="countdown"></h2>
+            <h2 id="result-text">Make your move!</h2>
+        </div>
+
+        <button id="reset-btn">🔁 Play Again</button>
+    </div>
+
+    <audio id="click-sound" src="click.mp3"></audio>
+    <audio id="win-sound" src="win.mp3"></audio>
+    <audio id="lose-sound" src="losesound.mp3"></audio>
+    <audio id="draw-sound" src="draw.mp3"></audio>
+
+    <script src="script.js"></script>
+</body>
+
+</html>
